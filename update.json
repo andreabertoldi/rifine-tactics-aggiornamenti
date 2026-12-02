@@ -1,7 +1,7 @@
 {
- "version": "2026.12.02.1349",
- "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.02.1349.zip",
- "sha256": "091d84a4dbc76175a4522df4f76c19aec69b82a91d597bff4627925e7a777094",
- "firma": "dff026636584433e80614db1fc62d79391a865a8356d243e10bae4660ca96dc789807e6334552b5a77d8b76c1a3237ad6de4288ef8c311da913bf37f3297e406",
- "note": "• Pezzi raccolti: lavorali uno alla volta (linea del tempo sul pezzo, ripetizione, salva e passa al successivo)\n"
+ "version": "2026.12.02.1540",
+ "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.02.1540.zip",
+ "sha256": "91d1ce9f25e4c5b6106c8893494e937a8aca342715865f3fe499e98e3257b24e",
+ "firma": "06d8e871016936bae366c63ea2f860d30a985228e7eb1f8f82baeeec4fc9997775876db7ee82ce408372137d9d6d10d44a07f234d100cb467c57b66087629903",
+ "note": "• Pezzi raccolti: lavorali uno alla volta (linea del tempo sul pezzo, ripetizione, salva e passa al successivo)\n• Esporta direttamente su Rifine Team (Spogliatoio): scegli squadra, stanza, titolo e nota\n• Manda a Rifine anche dopo l'esportazione; chiave Rifine nelle Impostazioni (⌘,), salvata nel portachiavi\n"
 }
