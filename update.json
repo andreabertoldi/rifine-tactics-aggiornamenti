@@ -1,7 +1,7 @@
 {
- "version": "2026.12.02.1540",
- "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.02.1540.zip",
- "sha256": "91d1ce9f25e4c5b6106c8893494e937a8aca342715865f3fe499e98e3257b24e",
- "firma": "06d8e871016936bae366c63ea2f860d30a985228e7eb1f8f82baeeec4fc9997775876db7ee82ce408372137d9d6d10d44a07f234d100cb467c57b66087629903",
- "note": "• Pezzi raccolti: lavorali uno alla volta (linea del tempo sul pezzo, ripetizione, salva e passa al successivo)\n• Esporta direttamente su Rifine Team (Spogliatoio): scegli squadra, stanza, titolo e nota\n• Manda a Rifine anche dopo l'esportazione; chiave Rifine nelle Impostazioni (⌘,), salvata nel portachiavi\n"
+ "version": "2026.12.03.2140",
+ "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.03.2140.zip",
+ "sha256": "ee252b497161ccab05e1c25fad320b0a0a4a8a124275b68352a5b95d633ac786",
+ "firma": "a4d85f213ca88a3e8d43286cd5fc1f7a61cbc7e49b0d80b2c7e075855114646b58317f305c89a1b02a4f2d338a3ee736651c6fde55309160f03cfd922b711604",
+ "note": "• aggiunta dei tag personalizzabili \n"
 }
