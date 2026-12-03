@@ -1,7 +1,7 @@
 {
- "version": "2026.12.03.2140",
- "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.03.2140.zip",
- "sha256": "ee252b497161ccab05e1c25fad320b0a0a4a8a124275b68352a5b95d633ac786",
- "firma": "a4d85f213ca88a3e8d43286cd5fc1f7a61cbc7e49b0d80b2c7e075855114646b58317f305c89a1b02a4f2d338a3ee736651c6fde55309160f03cfd922b711604",
- "note": "• aggiunta dei tag personalizzabili \n"
+ "version": "2026.12.03.2152",
+ "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.03.2152.zip",
+ "sha256": "bc665aeb1bf3aa374f9393bdbb275504060f5ee7146b964d63f8956e0c3d01db",
+ "firma": "eea7b4a657a87a4d0b3c0187a3b6c55150d95d0c64a276b98d48b9d08273a0a465daecd252c8ed880ee318dd007eadd9284dc4a3efb22e78ea95ef438eb5fd06",
+ "note": "• Aggiornamento 2026.12.03.2151 – Tag accoppiati e raccolte dai tag\n"
 }
