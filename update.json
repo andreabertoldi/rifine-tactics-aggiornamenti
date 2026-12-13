@@ -1,7 +1,7 @@
 {
- "version": "2026.12.03.2152",
- "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.03.2152.zip",
- "sha256": "bc665aeb1bf3aa374f9393bdbb275504060f5ee7146b964d63f8956e0c3d01db",
- "firma": "eea7b4a657a87a4d0b3c0187a3b6c55150d95d0c64a276b98d48b9d08273a0a465daecd252c8ed880ee318dd007eadd9284dc4a3efb22e78ea95ef438eb5fd06",
- "note": "• Aggiornamento 2026.12.03.2151 – Tag accoppiati e raccolte dai tag\n"
+ "version": "2026.12.13.1015",
+ "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.13.1015.zip",
+ "sha256": "4a5e04ede0625e9e2a4fcd9b4bace1149fd847c9a5eadb4c93254489f699e3f2",
+ "firma": "c79452b3e1733552af73bec16b5a694e5e49b066d047e4be7e545f9deff69796bf7c9ce9e102bb20f20ddf0d2cf43a028e790aeb5118f5319f4265a4dfae0e06",
+ "note": "• Manda a Rifine Scout: clip e foto nella scheda di un ragazzo segnalato (Manda a Rifine → Dove: Scout)\n• Da Tactics puoi anche segnalare un ragazzo nuovo («＋ Nuovo ragazzo…»)\n• «Prova il collegamento» (⌘,) mostra squadre di Team e Scout del tuo club\n"
 }
