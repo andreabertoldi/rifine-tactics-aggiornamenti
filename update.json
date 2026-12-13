@@ -1,7 +1,7 @@
 {
- "version": "2026.12.13.1015",
- "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.13.1015.zip",
- "sha256": "4a5e04ede0625e9e2a4fcd9b4bace1149fd847c9a5eadb4c93254489f699e3f2",
- "firma": "c79452b3e1733552af73bec16b5a694e5e49b066d047e4be7e545f9deff69796bf7c9ce9e102bb20f20ddf0d2cf43a028e790aeb5118f5319f4265a4dfae0e06",
- "note": "• Manda a Rifine Scout: clip e foto nella scheda di un ragazzo segnalato (Manda a Rifine → Dove: Scout)\n• Da Tactics puoi anche segnalare un ragazzo nuovo («＋ Nuovo ragazzo…»)\n• «Prova il collegamento» (⌘,) mostra squadre di Team e Scout del tuo club\n"
+ "version": "2026.12.13.1039",
+ "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.13.1039.zip",
+ "sha256": "2deccc190924134c5709c733bffd901690214893b03b4bd05542e335af48059d",
+ "firma": "68352daa952b7f246c21c9eb238131ea835804cdaca06b325d7219658a47cf461e250adb533a475b1cbd757ebbcb51b0739eb0a62bab4e9c9c2ece3aabd7820b",
+ "note": "• Esportazione: la voce «Rifine» vale per Team e Scout; dove mandare lo scegli nella finestra dopo (menu «Dove»)\n"
 }
