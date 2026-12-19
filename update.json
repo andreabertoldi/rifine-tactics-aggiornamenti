@@ -1,7 +1,7 @@
 {
- "version": "2026.12.19.1029",
- "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.19.1029.zip",
- "sha256": "3f3f8557f0e1671510a8d8fbb46a922ba0118777d52804bbd7e0dcfb47e4213d",
- "firma": "6215d1649a468c0b033bc4747c61e63e922de8b6a222c94bb3c779b34214ba17fe88f5f00a9aa701f4d16b43d6b748879b8c42d0fa81ef717a9e642bd7014909",
- "note": "• Disegni che seguono i giocatori (es. collega con figura chiusa): la durata che imposti vale davvero, anche da «Applica» in basso a destra\n• «segui per» ora si chiama «dura»: è la durata di partenza, poi la cambi tu\n"
+ "version": "2026.12.19.1117",
+ "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.19.1117.zip",
+ "sha256": "ef8fa20d314ba06941c901df01182cdcfa4359faf17316a5188d54e5072606fc",
+ "firma": "07ae6d81c8d539e890c0a254bd5d08e4cb68a36bd9e89442ba51a87af83316a835bd5786d4c83fcd4a75936235093ea00651418046e61cd3cf71006db7e8350a",
+ "note": "• Collega e figure che seguono i giocatori: se un giocatore esce dal bordo del video (la telecamera si sposta) la figura resta, con il suo cerchio tratteggiato dove è uscito, e il programma lo riprende da solo quando rientra\n• Se allunghi la durata mentre segue ancora i giocatori, continua a seguirli fino alla nuova fine\n• Tolto un vecchio modello di riconoscimento giocatori non più usato\n"
 }
