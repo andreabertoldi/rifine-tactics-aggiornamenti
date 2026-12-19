@@ -1,7 +1,7 @@
 {
- "version": "2026.12.13.1039",
- "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.13.1039.zip",
- "sha256": "2deccc190924134c5709c733bffd901690214893b03b4bd05542e335af48059d",
- "firma": "68352daa952b7f246c21c9eb238131ea835804cdaca06b325d7219658a47cf461e250adb533a475b1cbd757ebbcb51b0739eb0a62bab4e9c9c2ece3aabd7820b",
- "note": "• Esportazione: la voce «Rifine» vale per Team e Scout; dove mandare lo scegli nella finestra dopo (menu «Dove»)\n"
+ "version": "2026.12.19.1029",
+ "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.19.1029.zip",
+ "sha256": "3f3f8557f0e1671510a8d8fbb46a922ba0118777d52804bbd7e0dcfb47e4213d",
+ "firma": "6215d1649a468c0b033bc4747c61e63e922de8b6a222c94bb3c779b34214ba17fe88f5f00a9aa701f4d16b43d6b748879b8c42d0fa81ef717a9e642bd7014909",
+ "note": "• Disegni che seguono i giocatori (es. collega con figura chiusa): la durata che imposti vale davvero, anche da «Applica» in basso a destra\n• «segui per» ora si chiama «dura»: è la durata di partenza, poi la cambi tu\n"
 }
