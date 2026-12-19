@@ -1,7 +1,7 @@
 {
- "version": "2026.12.19.1117",
- "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.19.1117.zip",
- "sha256": "ef8fa20d314ba06941c901df01182cdcfa4359faf17316a5188d54e5072606fc",
- "firma": "07ae6d81c8d539e890c0a254bd5d08e4cb68a36bd9e89442ba51a87af83316a835bd5786d4c83fcd4a75936235093ea00651418046e61cd3cf71006db7e8350a",
- "note": "• Collega e figure che seguono i giocatori: se un giocatore esce dal bordo del video (la telecamera si sposta) la figura resta, con il suo cerchio tratteggiato dove è uscito, e il programma lo riprende da solo quando rientra\n• Se allunghi la durata mentre segue ancora i giocatori, continua a seguirli fino alla nuova fine\n• Tolto un vecchio modello di riconoscimento giocatori non più usato\n"
+ "version": "2026.12.19.1219",
+ "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.19.1219.zip",
+ "sha256": "956fbfc743f6be90e2f1aadcd5dce3669f921bbaade484360f6a0bd49c8602f4",
+ "firma": "cb82a1156439c5e0470de8ff078ebdd101d8758854488f0ca3a989aaa844c77d837df315b70fbbd6607db587810820c4ec1c7d3b115d93cd1538704a066e170a",
+ "note": "• Giocatore che esce dal bordo e rientra: il programma lo riprende da solo e non lo scambia più con un compagno della stessa figura (niente più due cerchi sotto lo stesso giocatore)\n• Cerchio tratteggiato solo per chi è davvero uscito dall'inquadratura: con «preciso» i giocatori ancora in calcolo restano col cerchio pieno\n• Se allunghi la durata mentre segue ancora i giocatori, continua a seguirli fino alla nuova fine\n"
 }
