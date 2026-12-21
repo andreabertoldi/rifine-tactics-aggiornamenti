@@ -1,7 +1,7 @@
 {
- "version": "2026.12.19.1219",
- "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.19.1219.zip",
- "sha256": "956fbfc743f6be90e2f1aadcd5dce3669f921bbaade484360f6a0bd49c8602f4",
- "firma": "cb82a1156439c5e0470de8ff078ebdd101d8758854488f0ca3a989aaa844c77d837df315b70fbbd6607db587810820c4ec1c7d3b115d93cd1538704a066e170a",
- "note": "• Giocatore che esce dal bordo e rientra: il programma lo riprende da solo e non lo scambia più con un compagno della stessa figura (niente più due cerchi sotto lo stesso giocatore)\n• Cerchio tratteggiato solo per chi è davvero uscito dall'inquadratura: con «preciso» i giocatori ancora in calcolo restano col cerchio pieno\n• Se allunghi la durata mentre segue ancora i giocatori, continua a seguirli fino alla nuova fine\n"
+ "version": "2026.12.21.1230",
+ "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.21.1230.zip",
+ "sha256": "7dad140b64757e94680a923e9e2d4eb82d2fc5eba5614dda012470fe39662fb4",
+ "firma": "6ceaaa256ba68f273ef4fad6a2d93525a0fe2ccb3b085be00ef7a086168094ef5900ac361aa87f47e0ed7c2dacd56e1ec597a918a2af0c99ae0f2cb57808ed0e",
+ "note": "• «Evidenzia giocatore» e gli altri disegni su un giocatore solo: restano per tutta la durata che imposti, anche se con «preciso» il calcolo è indietro o il giocatore si perde (in quel caso restano più tenui dove è stato visto l'ultima volta)\n• Giocatore che esce dal bordo e rientra: ripreso da solo, senza scambi con i compagni\n"
 }
