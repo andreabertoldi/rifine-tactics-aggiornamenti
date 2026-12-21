@@ -1,7 +1,7 @@
 {
- "version": "2026.12.21.1248",
- "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.21.1248.zip",
- "sha256": "7cd4641973d29678841b4f853d8b5666bd0677889289a7fcc596f508f35c06bc",
- "firma": "49f2e541781f91a54afce0cfd2da1241fa0462401a84746f626e23a6c458bf4718c04c31238f5a830fade2fa2f0c1ad3532fafdc592e45ce494232479b8d8f07",
- "note": "• Spazio libero attorno al giocatore: niente più «8,0 m» quando non c'è una misura vera. Il cerchio e i metri compaiono solo quando l'avversario più vicino è stato misurato davvero\n• Lo spazio conta solo gli avversari veri, non l'arbitro, i guardalinee o i portieri\n• «Evidenzia giocatore» e gli altri disegni su un giocatore solo restano per tutta la durata che imposti\n"
+ "version": "2026.12.21.1301",
+ "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.21.1301.zip",
+ "sha256": "972d96e64698274e6bc523f349a7626d75beed91a99b2b7392f1d5a4cb45bf1f",
+ "firma": "5e0ec8ff68c0389eb34f5ab81a1cd0713a4b5b5724d29afd3afe6c15d0ef07820312e9f4e1337baa42f0eb0077ed1cb9ff741eea951a5f5f0a7b162f6b158002",
+ "note": "• Spazio libero attorno al giocatore: misura continua per tutta la durata, anche quando l'avversario più vicino è lontano (prima il cerchio spariva). Sopra i 10 metri scrive «spazio oltre 10 m»\n• Lo spazio conta solo gli avversari veri, non l'arbitro, i guardalinee o i portieri\n• «Evidenzia giocatore» e gli altri disegni su un giocatore solo restano per tutta la durata che imposti\n"
 }
