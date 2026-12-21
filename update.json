@@ -1,7 +1,7 @@
 {
- "version": "2026.12.21.1230",
- "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.21.1230.zip",
- "sha256": "7dad140b64757e94680a923e9e2d4eb82d2fc5eba5614dda012470fe39662fb4",
- "firma": "6ceaaa256ba68f273ef4fad6a2d93525a0fe2ccb3b085be00ef7a086168094ef5900ac361aa87f47e0ed7c2dacd56e1ec597a918a2af0c99ae0f2cb57808ed0e",
- "note": "• «Evidenzia giocatore» e gli altri disegni su un giocatore solo: restano per tutta la durata che imposti, anche se con «preciso» il calcolo è indietro o il giocatore si perde (in quel caso restano più tenui dove è stato visto l'ultima volta)\n• Giocatore che esce dal bordo e rientra: ripreso da solo, senza scambi con i compagni\n"
+ "version": "2026.12.21.1248",
+ "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.21.1248.zip",
+ "sha256": "7cd4641973d29678841b4f853d8b5666bd0677889289a7fcc596f508f35c06bc",
+ "firma": "49f2e541781f91a54afce0cfd2da1241fa0462401a84746f626e23a6c458bf4718c04c31238f5a830fade2fa2f0c1ad3532fafdc592e45ce494232479b8d8f07",
+ "note": "• Spazio libero attorno al giocatore: niente più «8,0 m» quando non c'è una misura vera. Il cerchio e i metri compaiono solo quando l'avversario più vicino è stato misurato davvero\n• Lo spazio conta solo gli avversari veri, non l'arbitro, i guardalinee o i portieri\n• «Evidenzia giocatore» e gli altri disegni su un giocatore solo restano per tutta la durata che imposti\n"
 }
