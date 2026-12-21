@@ -1,7 +1,7 @@
 {
- "version": "2026.12.21.1303",
- "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.21.1303.zip",
- "sha256": "f571a6bc99cc9f6857044fa59a5d834918be5b4ce224c45249414279b49853b3",
- "firma": "574979d53d142b0c2455235bdebe727fbba674a8ffb144e1b8557f82c4b274d228417be06ae29fd4c21f6b5458e97cae9388f91cc0d5a2af18cbfb0685e31f08",
- "note": "• Spazio libero attorno al giocatore: misura continua per tutta la durata, anche quando l'avversario più vicino è lontano. Sopra i 10 metri scrive «spazio oltre 10 m». Conta solo gli avversari veri, non l'arbitro\n• Tutti i disegni che seguono i giocatori (evidenzia, collega, distanza…) restano per tutta la durata che imposti, dal primo all'ultimo fotogramma\n"
+ "version": "2026.12.21.1606",
+ "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.21.1606.zip",
+ "sha256": "dc01e7f9aa07830121cf9c790a641c534941ec514720e1d18ee86aaa299be132",
+ "firma": "2a62a71edb7ab9c38ca5837ce2e66adb4510c8269005e60bcdee8dfe9a74c1a08073dd3ea93a11595d2aedd9708d4cfa7db80dbc026087b2fe6055768eafe006",
+ "note": "• Spazio libero: le due squadre si riconoscono guardando tutti i giocatori in campo, e con il campo calibrato chi sta fuori dalle linee (guardalinee, bordo campo) non conta. Prima il guardalinee poteva essere preso per avversario\n• Spazio libero continuo per tutta la durata; sopra i 10 metri scrive «spazio oltre 10 m»\n• Tutti i disegni che seguono i giocatori restano per tutta la durata che imposti\n"
 }
