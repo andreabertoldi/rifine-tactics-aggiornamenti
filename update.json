@@ -1,7 +1,7 @@
 {
- "version": "2026.12.21.1606",
- "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.21.1606.zip",
- "sha256": "dc01e7f9aa07830121cf9c790a641c534941ec514720e1d18ee86aaa299be132",
- "firma": "2a62a71edb7ab9c38ca5837ce2e66adb4510c8269005e60bcdee8dfe9a74c1a08073dd3ea93a11595d2aedd9708d4cfa7db80dbc026087b2fe6055768eafe006",
- "note": "• Spazio libero: le due squadre si riconoscono guardando tutti i giocatori in campo, e con il campo calibrato chi sta fuori dalle linee (guardalinee, bordo campo) non conta. Prima il guardalinee poteva essere preso per avversario\n• Spazio libero continuo per tutta la durata; sopra i 10 metri scrive «spazio oltre 10 m»\n• Tutti i disegni che seguono i giocatori restano per tutta la durata che imposti\n"
+ "version": "2026.12.23.0832",
+ "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.23.0832.zip",
+ "sha256": "9a5846dd921226988233aef9960d5fec80693378001a4582c00a346fd6aa0217",
+ "firma": "568108bfec9745bfb4af235c7c5e49b89b26846c90b1d71ed587b340c68780a87f3284c577054836eceb679ce9a135fd306dbea0957038b55de1634dc53efc0a",
+ "note": "• Aiuto → Scorciatoie da tastiera: rifatte da capo, con tutti i tasti che funzionano oggi (video, pezzi, disegni, tag, finestre). I tasti dei tag sono quelli impostati nel lavoro aperto\n• Spazio libero: niente più guardalinee o persone a bordo campo prese per avversari\n"
 }
