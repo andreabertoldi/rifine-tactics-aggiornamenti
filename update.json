@@ -1,7 +1,7 @@
 {
- "version": "2026.12.23.0832",
- "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.23.0832.zip",
- "sha256": "9a5846dd921226988233aef9960d5fec80693378001a4582c00a346fd6aa0217",
- "firma": "568108bfec9745bfb4af235c7c5e49b89b26846c90b1d71ed587b340c68780a87f3284c577054836eceb679ce9a135fd306dbea0957038b55de1634dc53efc0a",
- "note": "• Aiuto → Scorciatoie da tastiera: rifatte da capo, con tutti i tasti che funzionano oggi (video, pezzi, disegni, tag, finestre). I tasti dei tag sono quelli impostati nel lavoro aperto\n• Spazio libero: niente più guardalinee o persone a bordo campo prese per avversari\n"
+ "version": "2026.12.23.1015",
+ "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.23.1015.zip",
+ "sha256": "1baef37937f43f7642281a3a4a5d57d6100d91f88c8152883ebac18f790f8f39",
+ "firma": "77845d106917227639c15ececca78a109824a928575a616a1e347c32dc6f3d8f0dd41535f9724c0630d632bda8c940b6e627ce68b3e57ffed90911442c425c03",
+ "note": "• Giocatori seguiti con «preciso»: il programma non resta più bloccato su «calcolo il giocatore…» alla fine della durata\n• Aiuto → Scorciatoie da tastiera rifatte con tutti i tasti di oggi\n• Spazio libero: niente più guardalinee o persone a bordo campo prese per avversari\n"
 }
