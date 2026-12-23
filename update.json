@@ -1,7 +1,7 @@
 {
- "version": "2026.12.23.1015",
- "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.23.1015.zip",
- "sha256": "1baef37937f43f7642281a3a4a5d57d6100d91f88c8152883ebac18f790f8f39",
- "firma": "77845d106917227639c15ececca78a109824a928575a616a1e347c32dc6f3d8f0dd41535f9724c0630d632bda8c940b6e627ce68b3e57ffed90911442c425c03",
- "note": "• Giocatori seguiti con «preciso»: il programma non resta più bloccato su «calcolo il giocatore…» alla fine della durata\n• Aiuto → Scorciatoie da tastiera rifatte con tutti i tasti di oggi\n• Spazio libero: niente più guardalinee o persone a bordo campo prese per avversari\n"
+ "version": "2026.12.23.1027",
+ "url": "https://raw.githubusercontent.com/andreabertoldi/rifine-tactics-aggiornamenti/main/update-2026.12.23.1027.zip",
+ "sha256": "a78d3a31293c35ce1fcccbfec66ac4a9fa89d73c0db9df16a4fc552ed51a8e23",
+ "firma": "50ddeb8336873be7a80d17fee2355155218c199fba6319e6a8d673271a966c2410c8b6511eaf022a4e1e12c1737690b6459f20cad8514b6b3e0b8aca9882b200",
+ "note": "• Ogni disegno nuovo sul video dura 5 secondi, anche quelli sui giocatori: poi lo cambi come vuoi selezionandolo, in basso a destra «Resta sul video per»\n• Barra in alto più pulita: tolte le caselle delle durate\n• Giocatori seguiti con «preciso»: niente più blocco su «calcolo il giocatore…» alla fine\n"
 }
